@@ -27,6 +27,9 @@ servers it's run by the `dotfiles.yml` playbook in `server-maintenance`.
 
 After the first run, `atuin login` once to sync history.
 
+For a new Mac, the full sequence (including Dock and Finder settings) is in
+[server-maintenance's README](https://github.com/ryancheley/server-maintenance#new-mac).
+
 ### Secrets
 
 Secrets are **not** version controlled. Copy the example and fill in real
