@@ -8,6 +8,8 @@ brew "direnv"
 brew "dust"
 # Play, record, convert, and stream select audio and video codecs
 brew "ffmpeg"
+# User-friendly command-line shell for UNIX-like operating systems
+brew "fish"
 # GitHub command-line tool
 brew "gh"
 # Distributed revision control system
