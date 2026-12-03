@@ -3,6 +3,8 @@ tap "git-pkgs/git-pkgs"
 tap "hashicorp/tap"
 tap "modem-dev/tap"
 tap "rjyo/moshi"
+# Incredibly fast JavaScript runtime, bundler, test runner, and package manager
+brew "bun"
 # Load/unload environment variables based on $PWD
 brew "direnv"
 # More intuitive version of du in rust
@@ -11,6 +13,8 @@ brew "dust"
 brew "ffmpeg"
 # User-friendly command-line shell for UNIX-like operating systems
 brew "fish"
+# Command-line fuzzy finder written in Go
+brew "fzf"
 # GitHub command-line tool
 brew "gh"
 # Distributed revision control system
@@ -33,6 +37,8 @@ brew "mas"
 brew "mosh"
 # Drop-in replacement for Terraform. Infrastructure as Code Tool
 brew "opentofu"
+# Swiss-army knife of markup format conversion
+brew "pandoc"
 # Execute binaries from Python packages in isolated environments
 brew "pipx"
 # Rsync for cloud storage
@@ -55,6 +61,8 @@ brew "modem-dev/tap/hunk", trusted: true
 brew "rjyo/moshi/moshi-hook", trusted: true
 # Password manager that keeps all passwords secure behind one password
 cask "1password"
+# Command-line interface for 1Password
+cask "1password-cli"
 # Browse, search and analyse your past AI coding sessions
 cask "agentsview"
 # Application launcher and productivity software
@@ -149,6 +157,8 @@ cargo "rumdl"
 cargo "zizmor"
 uv "ansible", with: ["ansible-core"]
 uv "pre-commit"
+uv "prek"
 uv "tox"
+uv "ty"
 uv "youtrack-cli"
 npm "corepack"
