@@ -149,6 +149,8 @@ step "Tools"
 install_script starship https://starship.rs/install.sh -y -b "$HOME/.local/bin"
 install_script atuin https://github.com/atuinsh/atuin/releases/latest/download/atuin-installer.sh
 install_script uv https://astral.sh/uv/install.sh
+# Native installer self-updates; macOS only, servers don't need it.
+[ "$OS" = Darwin ] && install_script claude https://claude.ai/install.sh
 
 step "Login shell"
 set_shell
