@@ -52,15 +52,69 @@ brew "git-pkgs/git-pkgs/forge", trusted: true
 brew "modem-dev/tap/hunk", trusted: true
 # Portable daemon + CLI that bridges AI coding agents to the Moshi mobile app
 brew "rjyo/moshi/moshi-hook", trusted: true
+# Password manager that keeps all passwords secure behind one password
+cask "1password"
 # Browse, search and analyse your past AI coding sessions
 cask "agentsview"
+# Application launcher and productivity software
+cask "alfred"
 # Compact TeX distribution as alternative to the full TeX Live / MacTeX
 cask "basictex"
+# Text, code, and markup editor
+cask "bbedit"
+# Anthropic's official Claude AI desktop app
+cask "claude"
+# Browser for SQLite databases
+cask "db-browser-for-sqlite"
+# Voice and text chat software
+cask "discord"
+# Drivers for DisplayLink docks, adapters and monitors
+cask "displaylink"
+# App to build and share containerised applications and microservices
+cask "docker-desktop"
+# Control your Elgato key lights
+cask "elgato-control-center"
+# Assign keys, and then decorate and label them
+cask "elgato-stream-deck"
 cask "font-dejavu"
 cask "font-jetbrains-mono-nerd-font"
 cask "font-noto-emoji"
+# Web browser
+cask "google-chrome"
+# Desktop app for terminals and coding agents
+cask "herdr-app"
+# Open-source desktop AI agent
+cask "hermes-desktop"
+# Keyboard customiser
+cask "karabiner-elements"
+# Automation software
+cask "keyboard-maestro"
+# Speech recognition tool
+cask "macwhisper"
+# Knowledge base that works on top of a local folder of plain text Markdown files
+cask "obsidian"
+# Get up and running with large language models locally
+cask "ollama-app"
+# Scheduling application focusing on organisation
+cask "omnifocus"
+# Window snapping tool
+cask "rectangle-pro"
+# Emoji picker optimised for blind people
+cask "rocket"
+# Team communication and collaboration software
+cask "slack"
+# Text editor for code, markup and prose
+cask "sublime-text"
+# Real time file synchronisation software
+cask "syncthing-app"
 # Menu bar manager
 cask "thaw"
+# Git client focusing on power and productivity
+cask "tower"
+# Open-source code editor
+cask "visual-studio-code"
+# Web browser with built-in email client focusing on customization and control
+cask "vivaldi"
 mas "Drafts", id: 1435957248
 mas "Fantastical", id: 975937182
 mas "Ivory", id: 6444602274
