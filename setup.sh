@@ -84,6 +84,11 @@ install_script() {
 install_macos() {
     # The Homebrew installer asks for your password; run setup.sh from a terminal on a new Mac.
     have brew || run /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)" || return 1
+    # DisplayLink installed by hand is invisible to brew (it's a .pkg), and the cask's
+    # installer then fails with "A newer version is already installed". Skip it.
+    if [ -d "/Applications/DisplayLink Manager.app" ] && ! brew list --cask displaylink >/dev/null 2>&1; then
+        export HOMEBREW_BUNDLE_CASK_SKIP="${HOMEBREW_BUNDLE_CASK_SKIP:-} displaylink"
+    fi
     brew bundle check --file="$DOTFILES/Brewfile" >/dev/null 2>&1 || run brew bundle --file="$DOTFILES/Brewfile"
 }
 
