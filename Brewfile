@@ -1,5 +1,6 @@
 tap "anomalyco/tap"
 tap "git-pkgs/git-pkgs"
+tap "hashicorp/tap"
 tap "modem-dev/tap"
 tap "rjyo/moshi"
 # Load/unload environment variables based on $PWD
@@ -38,8 +39,6 @@ brew "pipx"
 brew "rclone"
 # Command-line tool to interact with Gitea servers
 brew "tea"
-# Tool to build, change, and version infrastructure
-brew "terraform"
 # Terminal multiplexer
 brew "tmux"
 # Display directories as trees (with optional color/HTML output)
@@ -48,6 +47,8 @@ brew "tree"
 brew "anomalyco/tap/opencode", trusted: true
 # CLI for working with git forges (GitHub, GitLab, Gitea, Bitbucket)
 brew "git-pkgs/git-pkgs/forge", trusted: true
+# Tool to build, change, and version infrastructure
+brew "hashicorp/tap/terraform", trusted: true
 # Desktop-inspired terminal diff viewer for agent-authored changesets
 brew "modem-dev/tap/hunk", trusted: true
 # Portable daemon + CLI that bridges AI coding agents to the Moshi mobile app
