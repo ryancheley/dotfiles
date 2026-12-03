@@ -57,7 +57,7 @@ cask "1password"
 # Browse, search and analyse your past AI coding sessions
 cask "agentsview"
 # Application launcher and productivity software
-cask "alfred"
+cask "alfred@5"
 # Compact TeX distribution as alternative to the full TeX Live / MacTeX
 cask "basictex"
 # Text, code, and markup editor

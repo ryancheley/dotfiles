@@ -50,6 +50,19 @@ Regenerate it from the current machine with:
 HOMEBREW_NO_AUTO_UPDATE=1 brew bundle dump --file=Brewfile --force
 ```
 
+### Manual installs
+
+These apps have no Homebrew cask (or Mac App Store build `mas` can install), so
+install them by hand on a new Mac:
+
+- [HyperContext](https://club.macstories.net/posts/hypercontext) — local MCP
+  server for Mac apps, by Anders Borum
+- [Moshi](https://apps.apple.com/app/id6757859949) — iPhone/iPad app; install
+  from the App Store's "iPhone & iPad Apps" tab
+- [Epson FastFoto, ScanSmart and Scan 2](https://epson.com/support/ff680w) —
+  all three come from the FastFoto FF-680W "Drivers and Utilities Combo
+  Package" on the Downloads tab
+
 ### git
 
 Homebrew is also how I get the HTML docs for git — I find these easier to read
