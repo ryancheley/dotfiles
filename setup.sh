@@ -143,6 +143,11 @@ link config/pip ~/.config/pip
 link config/atuin ~/.config/atuin
 link config/direnv ~/.config/direnv
 [ "$OS" = Darwin ] && link config/karabiner ~/.config/karabiner
+if [ "$OS" = Darwin ]; then
+    # Link just the file: ~/.config/herdr also holds herdr's sockets, logs and sessions.
+    [ -d ~/.config/herdr ] || run mkdir -p ~/.config/herdr
+    link config/herdr/config.toml ~/.config/herdr/config.toml
+fi
 
 step "Tools"
 [ -d ~/.local/bin ] || run mkdir -p ~/.local/bin
