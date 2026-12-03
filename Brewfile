@@ -26,6 +26,8 @@ brew "hcloud"
 brew "jc"
 # Fast, flexible, config-based cli for linting Markdown/CommonMark files
 brew "markdownlint-cli2"
+# Mac App Store command-line interface
+brew "mas"
 # Remote terminal application
 brew "mosh"
 # Drop-in replacement for Terraform. Infrastructure as Code Tool
@@ -59,6 +61,12 @@ cask "font-jetbrains-mono-nerd-font"
 cask "font-noto-emoji"
 # Menu bar manager
 cask "thaw"
+mas "Drafts", id: 1435957248
+mas "Fantastical", id: 975937182
+mas "Ivory", id: 6444602274
+mas "rcmd", id: 1596283165
+mas "Tailscale", id: 1475387142
+mas "Telegram", id: 747648890
 vscode "anthropic.claude-code"
 vscode "astral-sh.ty"
 vscode "bradlc.vscode-tailwindcss"
